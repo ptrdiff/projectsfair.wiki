@@ -1,2 +1,2 @@
-Welcome to the projectsfair wiki!
-Here you can find user scenarios of our service.
+Добро пожаловать на вики Ярмарки Проектов!
+Здесь вы можете найти описание этого проекта, его назначение и возможности.
